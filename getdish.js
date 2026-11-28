@@ -71,7 +71,7 @@ const dishes = [
     name: 'Макароны с котлетами',
     price:'300р',
     count:'300гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/736x/1e/cf/32/1ecf32413153c00236606eb0f6f579f4.jpg',
     kind: 'meat'
 },
@@ -80,7 +80,7 @@ const dishes = [
     name: 'Паэлья',
     price:'350р',
     count:'400гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/1200x/82/66/3e/82663e13738a93dffe2cf8adced42778.jpg',
     kind: 'fish'
 },
@@ -89,7 +89,7 @@ const dishes = [
     name: 'Суши с форелью',
     price:'500р',
     count:'350гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/1200x/bf/cb/ff/bfcbffe24471fcacc72ccc677c1af5df.jpg',
     kind: 'fish'
 },
@@ -98,7 +98,7 @@ const dishes = [
     name: 'Карбонара',
     price:'350р',
     count:'300гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/736x/d1/77/2c/d1772c1976fb587d0994ff3e7b9556fa.jpg',
     kind: 'meat'
 },
@@ -107,7 +107,7 @@ const dishes = [
     name: 'Лазанья',
     price:'500р',
     count:'350гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/736x/28/d6/ae/28d6ae502c19e790a2b330cb31145f06.jpg',
     kind: 'meat'
 },
@@ -116,7 +116,7 @@ const dishes = [
     name: 'Чана масала',
     price:'400р',
     count:'350гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/736x/f3/10/f5/f310f572e20ebd474733d1b5d5df277b.jpg',
     kind: 'veg'
 },
@@ -125,7 +125,7 @@ const dishes = [
     name: 'Рататуй',
     price:'390р',
     count:'350гр',
-    category:'main',
+    category:'main-course',
     image:'https://i.pinimg.com/736x/f7/7c/62/f77c62b9b8dcbd27b22f13fec1624e55.jpg',
     kind: 'veg'
 },

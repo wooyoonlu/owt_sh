@@ -5,7 +5,7 @@
       sectionSelector: '.soups',
       title: 'Супы'
     },
-    main: {
+    "main-course": {
       sectionSelector: '.main_dishes',
       title: 'Главные блюда'
     },
@@ -17,8 +17,8 @@
       sectionSelector: '.salads',
       title: 'Салаты/стартеры'
     },
-    desert: {
-      sectionSelector: '.dessert',
+    dessert: {
+      sectionSelector: '.deserts',
       title: 'Десерты'
     }
   };
@@ -62,7 +62,7 @@
     card.setAttribute('data-kind', dish.kind);
 
     card.innerHTML = `
-      <img src="${dish.image}" alt="${dish.name}">
+      <img src="https://web-basics-api-gagashaggy.msk1.amvera.tech/labs/api/${dish.image}?api_key=44c50b88-0370-37dc-a9ef-dc58f02a23ed" alt="${dish.name}">
       <p class="price">${dish.price}</p>
       <p class="name">${dish.name}</p>
       <p class="count">${dish.count}</p>
