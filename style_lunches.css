@@ -24,8 +24,6 @@ section div div{
     transition: border-color 0.5s ease;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
     cursor: pointer;
-    /*background-color: rgb(225, 225, 225);*/
-    /*grid-template-rows:max-content;*/
 }
 
 section div div:hover{
@@ -44,9 +42,6 @@ section h2{
 }
 
 section div div img{
-    /*margin-left: auto; 
-    margin-right: auto;
-    margin-bottom: 12px;*/
     display: block;
     
     border-radius: 10px;
@@ -59,23 +54,19 @@ section div div img{
     margin:0 auto 15px;
 }
 
-/*цена*/
 section div div .price{
     padding: 5px;
     font-size: 1.25rem;
     margin-bottom: 5px;
 }
 
-/*название*/
 section div div .name{
     padding: 5px;
     font-size: 1.15rem;
-  margin-bottom: 5px;
-  flex-grow: 1;
-
+    margin-bottom: 5px;
+    flex-grow: 1;
 }
 
-/*вес/объем*/
 section div div .volume{
     padding: 5px;
     margin-bottom: 15px;
@@ -88,7 +79,6 @@ section div div button{
     cursor: pointer;
     font-weight: 600;
     border: 2px solid rgba(128, 128, 128, 0.733);
-    
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -103,7 +93,6 @@ section div div button{
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
 
 .soup_class_div {
   display: flex;
@@ -137,11 +126,6 @@ section div div button{
 .dish_card.hidden{
   display: none;
 }
-
-
-
-
-
 
 .forma{
     max-width: 1600px;
@@ -302,8 +286,6 @@ section div div div.order_empty{
     text-align: center;
   }
 
-  
-
   .dish-grid {
     grid-template-columns: 1fr;
   }
@@ -319,6 +301,7 @@ section div div div.order_empty{
   gap: 5px;
   
 }
+
 .combo{
   display: flex;
   flex-wrap: wrap;
@@ -328,8 +311,8 @@ section div div div.order_empty{
   border-radius: none;
   box-shadow: none;
   border: white solid 2px;
-
 }
+
 .combo_dish{
   display: flex;
   flex-direction: column;
@@ -341,27 +324,33 @@ section div div div.order_empty{
   border-radius: none;
   box-shadow: none;
 }
+
 .combo_grid:hover, .combo:hover, .combo_dish:hover{
     transform: none;
     transition: none;
     border: white solid 2px;
 }
+
 .combo_dish img{
   width: 60px;
   height: 60px;
   object-fit: contain;
 }
+
 .combo_dish img:hover{
   transform: translateY(-8px) scale(1.1);
 }
+
 .desert_n{
   margin-top: 15px;
   font-size: 12px;
   color:#555;
 }
+
 .combo_dish p{
   font-size: 0.80rem
 }
+
 .notification_overlay {
   position: fixed;
   inset:0;
@@ -370,6 +359,7 @@ section div div div.order_empty{
   justify-content: center;
   z-index: 1000;
 }
+
 .notification{
   background: #fff;
   padding: 25px 30px;
@@ -378,6 +368,7 @@ section div div div.order_empty{
   max-width: 420px;
   text-align: center;
 }
+
 .notification_text {
   margin: 0 0 20px;
   font-size: 18px;
@@ -396,4 +387,17 @@ section div div div.order_empty{
 .notification_button:hover {
   background-color: #2f80ed;
   color: #fff;
+}
+
+.order_panel { 
+  position: sticky; 
+  bottom: 0; 
+  background: #fff; 
+  padding: 10px 20px; 
+  z-index: 10;
+}
+
+.checkout_disabled { 
+  pointer-events: none; 
+  opacity: .5; 
 }

@@ -70,13 +70,11 @@ main{
   margin: 0px;
   padding: 0px;
   flex: 1;
-  /*padding: 20px 40px;*/
 }
 
 .imagee{
   display: flex;
   padding: 10px;
-  /*align-items: center;*/
 }
 
 .imagee img{
@@ -91,6 +89,7 @@ a {
   color:black;
   padding: auto;
 }
+
 a:hover {
  color:var(--main-color);
 }
@@ -99,7 +98,6 @@ a:hover {
   text-decoration: none;
   color:black;
   padding: 20px 20px;
-  /*margin: 20px;*/
 }
 
 .about p{
@@ -108,14 +106,12 @@ a:hover {
   color:black;
   font-size: 120%;
   padding: 20px;
-  /*margin: 20px;*/
 }
 
 .plus h2 {
   text-decoration: none;
   color:black;
   padding: 20px 20px;
-  /*margin: 20px;*/
 }
 
 .plus p{
@@ -123,7 +119,6 @@ a:hover {
   display: block;
   color:black;
   padding: 20px;
-  /*margin: 20px;*/
 }
 
 .plus ul{
@@ -137,7 +132,6 @@ a:hover {
   text-decoration: none;
   color:black;
   padding: 20px 20px;
-  /*margin: 20px;*/
 }
 
 p {
@@ -186,12 +180,10 @@ top{
   margin-bottom: 0;
 }
 
-
-
 nav a.active{
   color: var(--main-color);
 }
-/* Адаптивность главной ≤800px */
+
 @media (max-width: 800px) {
   .imagee {
     width: 500px;
@@ -206,7 +198,7 @@ nav a.active{
     text-align: center;
   }
 }
-/* Адаптивность главной ≤600px */
+
 @media (max-width: 600px) {
   .nav {
     flex-direction: column;
@@ -226,7 +218,7 @@ nav a.active{
     width: 100%;
   }
 }
-/* Адаптивность главной ≤400px: таблица */
+
 @media (max-width: 400px) {
   .info-table th,
   .info-table td {
@@ -239,4 +231,42 @@ nav a.active{
   .top td {
     font-size: calc(1rem - 4px);
   }
+}
+
+.dish_card.selected {
+  outline: 3px solid #2f80ed;
+}
+
+.order_panel {
+  position: sticky;
+  top: 20px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order_panel.hidden {
+  display: none;
+}
+
+.order_panel_link {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2f80ed;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.order_panel_link.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.order_empty_message{
+  margin: 0 10% 0 10%;
+  padding: 20px;
+  text-decoration: none;
 }
