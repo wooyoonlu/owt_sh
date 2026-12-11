@@ -1,0 +1,51 @@
+* {
+    font-family: "Press Start 2P", system-ui;
+}
+
+.hero { 
+    background: linear-gradient(135deg, #1f2937, #457ab6); 
+}
+.hero-img { 
+    max-height: 380px; 
+    object-fit: cover; 
+    width: 100%; 
+}
+.feature-icon { 
+    font-size: 2.5rem; 
+    color: #4eadd5; 
+}
+.cta { 
+    background: #235484; 
+}
+.btn-brand {
+  background-color: #00ddff;
+  border-color: #00a8d6;
+  color: #000000;
+}
+.btn-brand:hover {
+  background-color: #1e86ac;
+  border-color: #147388;
+  color: #fff;
+}
+.footer{
+    position: sticky;
+    margin: 60px 0px 0px 0px;
+    border-top: 1px solid var(--line);
+    padding: 20px 40px;
+    background: #414142;
+    text-align: center;
+    color: #414142;
+    flex-shrink: 0;
+    overflow: hidden;    
+}
+
+.footer p{
+    color: black;
+    background: #414142;
+    margin-bottom: 0;
+    overflow: hidden;
+}
+
+.footer *:last-child{
+  margin-bottom: 0;
+}
