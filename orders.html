@@ -1,0 +1,58 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Собрать ланч</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+	    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+		href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style_lunches.css">
+        <link rel="stylesheet" href="orders_style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <script src="getdish.js"></script>
+        <script src="raspdish.js"></script>
+    </head>
+    <!--тело страницы-->
+    <body>
+        <header class="header">
+            <h1>Интернет-кафе Милс</h1>
+            <nav>
+                <a href="index.html">О нас</a>
+                <a href="">Услуги</a>
+                <a href="lunches.html">Собрать ланч</a>
+                <a href="order.html">Оформить заказ</a>
+                <a href="orders.html" class="active">Заказы</a>
+                <a href="#footer1">Контакты</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>История заказов</h2>
+                <table class="orders_table">
+                    <thead>
+                    <tr>
+                        <th>№</th><th>Дата оформления</th><th>Состав заказа</th>
+                        <th>Стоимость</th><th>Время доставки</th><th>Действия</th>
+                    </tr>
+                    </thead>
+                    <tbody id="orders_body"></tbody>
+                </table>
+                <p id="orders_empty" class="hidden">У вас пока нет заказов.</p>
+            </section>
+        </main>
+        <footer class = "footer" id="footer1">
+                <p>Позвонить нам: +7 800 555 35 35</p>
+                <p>&COPY; </p>        
+        </footer>
+        <div id="toast_box">
+        </div>
+        <div id="modal_overlay" class="modal_overlay hidden">
+        </div>
+        <script src="storage.js"></script>
+        <script src="orders.js"></script>
+    </body>
+</html>
